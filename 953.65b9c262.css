@@ -1,0 +1,1 @@
+.dark-mode #tooltip{border:unset;background:#424242}.dark-mode #arrow{border:unset}#tooltip{background:#f5f5f5;border-radius:8px;padding:20px 0;transition:visibility .3s ease-in-out,opacity .3s ease-in-out}.tooltip-fade{opacity:0}#tooltip #arrow{background:inherit;box-shadow:3px 3px 4px -2px var(--bs-dark);transform:rotate(45deg)}
